@@ -1,5 +1,3 @@
-# Assembly guide
-
 Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOBle#sourcing-parts), then print the 3D parts from [STL/](https://github.com/timrobot/SOBle/tree/master/STL/) and follow the steps below.
 
 Each step has an illustration where noted (see the [quick reference](#quick-reference--all-steps) table).
@@ -35,7 +33,30 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 
 ## Step 2 — Omni-directional rollers
 
-> **IN MAINTENANCE:** This section is currently being reconstructed in order to fix a mechanical issue that was encountered during testing. Please come back later.
+
+| Part | Qty | Notes |
+| ---- | --- | ----- |
+| Filament cut to 29 cm | 1 | Roller axle material |
+| Roller | 5 | [Roller.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Roller.stl) |
+| Omniwheel frame side | 2 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
+| Hub retaining ring | 1 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
+
+
+**Assembly**
+
+1. Slide the **five rollers** onto the **29 cm filament**, spacing them evenly.
+
+   <img src="images/2a.png" height="280" alt="Step 2a">
+
+2. Clamp the **filament** between the **two omniwheel frame sides**.
+
+   <img src="images/2b.png" height="280" alt="Step 2b">
+
+3. Place the clamped frame onto the **omniwheel core** and secure it with the **hub retaining ring**.
+
+   <img src="images/2c.png" height="280" alt="Step 2c">
+
+4. Repeat **Steps 2.1–2.3** for the other side of the omniwheel.
 
 ---
 
