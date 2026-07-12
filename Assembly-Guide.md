@@ -111,9 +111,11 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 
    <img src="images/4b.png" height="280" alt="Step 4b">
 
-3. Run the **main base bolt** through the **arm base** and tighten it on the **servo bracket**.
+3. Place the **arm base** on top of the **servo bracket**. Run the **main base bolt** through the **arm base** and tighten it on the **servo bracket**.
 
    <img src="images/4c.png" height="280" alt="Step 4c">
+
+4. Repeat for the other side as well.
 
 ---
 
@@ -142,6 +144,8 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 
    <img src="images/5c.png" height="280" alt="Step 5c">
 
+4. Repeat for the other side.
+
 ---
 
 ## Step 6 — Front wheel assembly
@@ -151,24 +155,23 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 | ---- | --- | ----- |
 | Traction servo assembly | 1 | From Step 4 |
 | Traction wheel bearing | 1 | From Step 5 |
-| Front axle | 1 | [Front Axle Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Front%20Axle/Front%20Axle%20Halve.stl) |
-| Front grip wheel | 1 | [Front Wheels Grippy v2.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Front%20Wheels%20Grippy%20v2.stl) |
-| Front axle clip | 1 | [Front Axle Clip.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Front%20Axle/Front%20Axle%20Clip.stl) |
+| VEX shaft half | 1 | [Front Axle Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Front%20Axle%20Halve.stl) |
+| VEX Traction Wheel | 1 | [VEX item 276-1497](https://www.vexrobotics.com/wheels.html) |
 | Front drive bolt | 1 | [Front Drive Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Front%20Drive%20Bolt.stl) |
 | Main base bolt | 2 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
 
 
 **Assembly**
 
-1. Insert the **front axle** into the **front grip wheel**, then into the **traction wheel bearing**. Secure by pushing the **front axle clip** onto the axle.
+1. Insert the **VEX shaft half** into the **VEX Traction Wheel**, then into the **traction wheel bearing**.
 
    <img src="images/6a.png" height="280" alt="Step 6a">
 
-2. Align the axle end to face the **servo axle plate**. Push together and secure by locking the **front drive bolt** into the arm base side thread.
+2. Align the axle end to face the **servo coupler**, then push the axle into the **servo coupler** until it clicks in place. Secure by locking the **front drive bolt** into the arm base side thread.
 
    <img src="images/6b.png" height="280" alt="Step 6b">
 
-3. Repeat **Steps 4–6** for the other side.
+3. Repeat for the other side.
 
 4. Use **two main base bolts** to attach the **rear base** to the **arm base**.
 

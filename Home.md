@@ -16,7 +16,7 @@ The SO101 Platform is a four-wheeled differential-drive mobile base with an SO10
   </tr>
 </table>
 
-Download the standalone viewer for Windows, macOS, or Linux from [**GitHub Releases**](https://github.com/timrobot/SOBle/releases). No Python install required — download, make it executable on Linux/macOS if needed, and run. The viewer uses the same [`soble`](https://github.com/timrobot/SOBle) API as the code examples in the main repo.
+Open the viewer at [**timrobot.github.io/SOBle**](https://timrobot.github.io/SOBle). Before connecting in Chrome, first enable the Bluetooth flags in `chrome://flags`. The viewer uses the same [`soble`](https://github.com/timrobot/SOBle) API as the code examples in the main repo.
 
 ---
 
