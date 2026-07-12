@@ -396,7 +396,7 @@ If you plan to add the **Raspi camera attachment**, print [`SO-ARM101_IMX708_wri
 | Step | Summary | Image |
 | ---- | ------- | ----- |
 | 1 | Omni-directional ball bearing | [1a.png](images/1a.png) · [1b.png](images/1b.png) · [1c.png](images/1c.png) |
-| 2 | Omni-directional rollers | — |
+| 2 | Omni-directional rollers | [2a.png](images/2a.png) · [2b.png](images/2b.png) · [2c.png](images/2c.png) |
 | 3 | Rear omni-wheel assembly | [3a.png](images/3a.png) · [3b.png](images/3b.png) |
 | 4 | Traction wheel servo | [4a.png](images/4a.png) · [4b.png](images/4b.png) · [4c.png](images/4c.png) |
 | 5 | Traction wheel bearing | [5a.png](images/5a.png) · [5b.png](images/5b.png) · [5c.png](images/5c.png) |
