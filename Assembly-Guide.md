@@ -1,7 +1,5 @@
 Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOBle#sourcing-parts), then print the 3D parts from [STL/](https://github.com/timrobot/SOBle/tree/master/STL/) and follow the steps below.
 
-Each step has an illustration where noted (see the [quick reference](#quick-reference--all-steps) table).
-
 ---
 
 ## Step 1 — Omni-directional ball bearing
@@ -28,6 +26,8 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 3. Push the **ball retainer** into the balls until it **snaps into place**.
 
    <img src="images/1c.png" height="280" alt="Step 1c">
+
+4. Repeat for the other side.
 
 ---
 
@@ -58,6 +58,8 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 
 4. Repeat **Steps 2.1–2.3** for the other side of the omniwheel.
 
+5. Repeat for the other side of the robot.
+
 ---
 
 ## Step 3 — Rear omni-wheel assembly
@@ -82,7 +84,7 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 
    <img src="images/3b.png" height="280" alt="Step 3b">
 
-3. Repeat **Steps 1–3** for the other side.
+3. Repeat for the other side.
 
 ---
 
@@ -115,7 +117,7 @@ Each step has an illustration where noted (see the [quick reference](#quick-refe
 
    <img src="images/4c.png" height="280" alt="Step 4c">
 
-4. Repeat for the other side as well.
+4. Repeat for the other side.
 
 ---
 
@@ -214,28 +216,26 @@ Build the follower arm per the official [LeRobot SO-101 assembly guide](https://
 
 The two **Feetech STS3215** traction-wheel servos ship with the factory ID. Each must be set to **ID 7 (left)** and **ID 8 (right)** before the robot is wired up. Use the **SO101 Driver board** (not the LCD board) and keep the **two jumpers on B** until the end of this section.
 
-1. **Get the repo** (needed for `configure-left-right.py` and the rest of the build):
+1. Plug a **USB-C** cable from your computer into the **SO101 Driver board**.
+2. Plug in the **barrel jack** (UBEC / bench power — do not connect the battery yet if you are still on the bench).
+3. Go to https://timrobot.github.io/SOBle/ on Google Chrome. Accept all permissions.
+4. Connect to the Driver board's port on the upper right hand corner by clicking on the *Leader Port* dropdown and selecting the proper port.
 
-   ```bash
-   git clone https://github.com/timrobot/SOBle.git
-   cd SOBle
-   ```
+<img src="images/InterfaceLeaderSelect.png" height="300" alt="WebUI Interface Leader Port">
 
-2. Plug a **USB-C** cable from your computer into the **SO101 Driver board**.
-3. Plug in the **barrel jack** (UBEC / bench power — do not connect the battery yet if you are still on the bench).
-4. From the repo root, run the motor ID script (default port is macOS; Linux e.g. `/dev/ttyACM0`, Windows `COM3`):
+5. Click on the settings button on the lower right hand corner.
 
-   ```bash
-   cd examples
-   python configure-left-right.py
-   ```
+<img src="images/InterfaceSettings.png" height="300" alt="WebUI Interface Settings">
 
-   Use `-c` / `--comport` if your port differs, e.g. `python configure-left-right.py -c /dev/ttyACM0`.
+6. **Left motor only** — plug the left servo into the driver bus, select **7** on the dropdown, **Flash Servo**, then **unplug** the left motor when the script says it succeeded.
 
-5. **Left motor only** — plug the left traction servo into the driver bus, press **Enter**, then **unplug** the left motor when the script says it succeeded.
-6. **Right motor only** — plug in the right traction servo, press **Enter**, then **unplug** the right motor when done.
-7. **Unplug all power** — disconnect the barrel jack and the USB-C cable from the SO101 Driver board.
-8. Move the **two jumpers** on the SO101 Driver board from **B** to **A**.
+<img src="images/Flash7.png" height="280" alt="Flash ServoID 7">
+
+7. **Right motor only** — plug the right servo into the driver bus, select **8** on the dropdown, **Flash Servo**, then **unplug** the left motor when the script says it succeeded.
+
+<img src="images/Flash8.png" height="280" alt="Flash ServoID 8">
+
+8. **Unplug all power** — disconnect the barrel jack and the USB-C cable from the SO101 Driver board.
 9. Wire **J2** (servo 2) to the **left traction motor**.
 10. Wire the **left traction motor** to the **right traction motor**.
 11. Wire the **right traction motor** to **J1** (servo 1).
@@ -248,10 +248,10 @@ The two **Feetech STS3215** traction-wheel servos ship with the factory ID. Each
 
 If the board is already on the robot, **do not power the robot**. The SO101 Driver board may be damaged if the robot is powered without a shared ground.
 
-1. **Install the Python package** on your laptop (if you have not already):
+1. **Clone** the SOBle repository on your laptop:
 
    ```bash
-   pip install "soble @ git+https://github.com/timrobot/SOBle.git@master"
+   git clone https://github.com/timrobot/SOBle.git
    ```
 
 2. Plug a **USB-C** cable from your computer to the **LCD board**.
@@ -259,7 +259,7 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
 4. **Apply the patch** — before uploading, run from the repo (required for the Waveshare LCD on ESP32 core 4.x):
 
    ```bash
-   cd esp32
+   cd SOBle/esp32
    ./patches/apply.sh
    ```
 
@@ -334,28 +334,47 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
 
 ## Step 12 — Wiring the arm UART and power
 
-1. Attach the jumper headers (or hooks) to the LCB board's right side (**Diagram A**), and then wire them to the SO101 Driver board (**Diagram B**).
+1. Move the **two jumpers** on the SO101 Driver board from **B** to **A**.
+2. Attach the TX/RX jumper headers (or hooks) to the LCB board's right side (**Diagram A**), and then wire them to the SO101 Driver board (**Diagram B**).
 
    <img src="images/UART%20Wiring.png" height="280" alt="Diagram A — UART wiring">
 
    <img src="images/Driver%20Wiring.png" height="280" alt="Diagram B — driver wiring">
 
-2. LCD connection options:
-   1. **With Raspi camera** — Use a USB-C → µ-USB cable from the UBEC to the Raspi PWR. Use a µ-USB → USB-C cable from Raspi USB to the LCD board. *(See [Raspi camera attachment *(optional)*](#raspi-camera-attachment-optional) for camera assembly.)*
-   2. **No Raspi camera, UBEC USB-C** — Use a USB-C to USB-C cable from the UBEC to the LCD board.
-   3. **No Raspi camera, UBEC header** — Plug the header into the right side of the LCD board (as shown).
-3. Plug the barrel connector into the SO101 Driver board.
-4. Insert the 7.4 V battery into the battery cage and secure it with the **battery lock** ([Battery Lock.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Battery%20Lock.stl)).
+3. LCD connection options:
+
+   | Configuration | Instructions |
+   | --- | --- |
+   | **No Raspi camera, UBEC header** | Plug the header into the right side of the LCD board (as shown). |
+   | **No Raspi camera, UBEC USB-C** | Use a USB-C to USB-C cable from the UBEC to the LCD board. |
+   | **With Raspi camera** | Use a USB-C → µ-USB cable from the UBEC to the Raspi PWR. Use a µ-USB → USB-C cable from Raspi USB to the LCD board. *(See [Raspi camera attachment *(optional)*](#raspi-camera-attachment-optional) for camera assembly.)* |
+
+4. Plug the barrel connector into the SO101 Driver board.
+5. Insert the 7.4 V battery into the battery cage and secure it with the **battery lock** ([Battery Lock.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Battery%20Lock.stl)).
 
 ---
 
-## Step 13 — Powering up the robot
+## Step 13 — Controlling the robot
+
+1. Plug the leader arm into your PC or Mac.
+2. Plug the XT60 male connector into the battery's XT60 female socket. **This will power the robot.**
+
+### WebUI
+3. Go to Google Chrome and **enable** all Bluetooth/BLE flags.
+4. Go to https://timrobot.github.io/SOBle/. Read the robot name on the OLED. Type it in the search bar and press **Connect**.
+5. Control the robot using **WASD** and the **leader arm**.
+
+### Python Script
 
 > **WARNING:** When you start the example below, the **follower arm on the robot** will immediately engage to match the joint mapping in your config file. Keep hands clear of the arm and make sure it has room to move before running.
 
-1. Plug the leader arm into your PC or Mac. Record the serial port.
-2. Plug the XT60 male connector into the battery's XT60 female socket. **This will power the robot.**
-3. Read the robot name on the OLED. Then, on your PC or Mac:
+6. Pip install the library if you have not already:
+
+   ```bash
+   pip install "soble @ git+https://github.com/timrobot/SOBle.git@master"
+   ```
+
+7. Read the robot name on the OLED. Then, on your PC or Mac:
 
    ```bash
    cd examples
@@ -366,7 +385,7 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
    - `-n` — *Robot name* (e.g. `Capybara`)
    - `-c` — *Config file* — leader/follower joint limits (see [config.json](https://github.com/timrobot/SOBle/blob/master/examples/config.json))
 
-You can now control the robot using **WASD** and the leader arm.
+8. Control the robot using **WASD** and the **leader arm**.
 
 ---
 
@@ -391,23 +410,5 @@ If you plan to add the **Raspi camera attachment**, print [`SO-ARM101_IMX708_wri
 
 ---
 
-## Quick reference — all steps
-
-| Step | Summary | Image |
-| ---- | ------- | ----- |
-| 1 | Omni-directional ball bearing | [1a.png](images/1a.png) · [1b.png](images/1b.png) · [1c.png](images/1c.png) |
-| 2 | Omni-directional rollers | [2a.png](images/2a.png) · [2b.png](images/2b.png) · [2c.png](images/2c.png) |
-| 3 | Rear omni-wheel assembly | [3a.png](images/3a.png) · [3b.png](images/3b.png) |
-| 4 | Traction wheel servo | [4a.png](images/4a.png) · [4b.png](images/4b.png) · [4c.png](images/4c.png) |
-| 5 | Traction wheel bearing | [5a.png](images/5a.png) · [5b.png](images/5b.png) · [5c.png](images/5c.png) |
-| 6 | Front wheel assembly | [6a.png](images/6a.png) · [6b.png](images/6b.png) · [6d.png](images/6d.png) |
-| 7 | Mount SO101 follower arm | [7a.png](images/7a.png) · [7b.png](images/7b.png) · [7c.png](images/7c.png) |
-| 8 | Configure left/right traction motor IDs (SO101 Driver board, jumpers B→A) | — |
-| 9 | Install SOBle and flash firmware | [esp32s3lcd.png](images/esp32s3lcd.png) |
-| 10 | Prepare cables and LCD header pins | [10a.png](images/10a.png) · [10b.png](images/10b.png) · [10c.png](images/10c.png) |
-| 11 | Mounting the Electronics | [11a.png](images/11a.png) · [11b.png](images/11b.png) · [11c.png](images/11c.png) · [11d.png](images/11d.png) · [11e.png](images/11e.png) |
-| 12 | Wire arm UART, UBEC, and LCD power | [UART Wiring.png](images/UART%20Wiring.png) · [Driver Wiring.png](images/Driver%20Wiring.png) |
-| 13 | Power on, run `viz-apriltags.py` | — |
-| — | *Optional:* Raspi camera + AprilTag service | [CamMount.png](images/CamMount.png) |
-
-If a printed part name in your slicer folder differs from the labels above, match by shape to the step image.
+[![Back to Home](https://img.shields.io/badge/Back-Home-2da44e?style=for-the-badge)](Home)
+[![Next Tutorials](https://img.shields.io/badge/Next-Tutorials-1f6feb?style=for-the-badge)](Tutorials)
