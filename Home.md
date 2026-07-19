@@ -16,19 +16,15 @@ The SO101 Platform is a four-wheeled differential-drive mobile base with an SO10
   </tr>
 </table>
 
-Open the viewer at [**timrobot.github.io/SOBle**](https://timrobot.github.io/SOBle). Before connecting in Chrome, first enable the Bluetooth flags in `chrome://flags`. The viewer uses the same [`soble`](https://github.com/timrobot/SOBle) API as the code examples in the main repo.
+The viewer is located at [**timrobot.github.io/SOBle**](https://timrobot.github.io/SOBle). Before connecting in Chrome, first enable the Bluetooth flags in `chrome://flags`. In the steps below, we explain how to build the platform which is used in SOBle.
 
----
+### Source the Parts
 
-## Source the Parts
+To build the SO101 Platform, follow the [SOBle README Parts Table](https://github.com/timrobot/SOBle#sourcing-parts). It contains the bill of materials with buy links, optional Raspberry Pi + camera parts, and pointers to the 3D print files in [STL/](https://github.com/timrobot/SOBle/tree/master/STL/). Print files assume roughly 1–2 kg of PLA. We highly recommend a printer with a bed size of at least 200mm x 200mm.
 
-Follow the [SOBle README](https://github.com/timrobot/SOBle#sourcing-parts). It contains the bill of materials with buy links, optional Raspberry Pi + camera parts, and pointers to the 3D print files in [STL/](https://github.com/timrobot/SOBle/tree/master/STL/). Print files assume roughly 1–2 kg of PLA; see the README if this is your first time printing or you do not own a printer.
+The **SO101 follower arm** (Feetech servos and controller) are purchased separately from the platform electronics in that table. You can find those parts [here](https://github.com/TheRobotStudio/SO-ARM100).
 
-The **SO101 follower arm** (Feetech servos and controller) is purchased separately from the platform electronics in that table.
-
----
-
-## Assembly
+### Assembly
 
 Once parts and prints are ready, follow the step-by-step [**Assembly Guide**](Assembly-Guide).
 
@@ -36,4 +32,17 @@ Once parts and prints are ready, follow the step-by-step [**Assembly Guide**](As
 
 ## Tutorials
 
-We appreciate your patience as we work to populate this section with useful tutorials.
+| # | Tutorial |
+| --- | --- |
+| 1 | [Detecting an AprilTag cube from camera](ATagDetection) |
+| 2 | [Getting the pose of an AprilTag cube](ATagPose) |
+| 3 | [Visualizing the pose of an AprilTag (optional)](ATagPoseViz) |
+| 4 | [Facing AprilTag using wheels](FaceATagWheels) |
+| 5 | [Facing AprilTag using arm](FaceATagArm) |
+| 6 | [Moving arm to AprilTag cube (2D plane)](MoveArmToATag2D) |
+| 7 | [Grabbing AprilTag cube](GrabATagCube) |
+| 8 | [Finding pose of camera relative to AprilTag landmark](ATag2CamPose) |
+| 9 | [Mapping AprilTag landmarks on 2D](ATagMap) |
+| 10 | [Getting incremental position (IMU-wheel odometry)](ImuWheelOdometry) |
+| 11 | [Path planning](PathPlanning) |
+| 12 | [Adjusting position (2D) using TagSLAM-odometry fusion](ATagLocalizeFusion) |

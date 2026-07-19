@@ -411,4 +411,4 @@ If you plan to add the **Raspi camera attachment**, print [`SO-ARM101_IMX708_wri
 ---
 
 [![Back to Home](https://img.shields.io/badge/Back-Home-2da44e?style=for-the-badge)](Home)
-[![Next Tutorials](https://img.shields.io/badge/Next-Tutorials-1f6feb?style=for-the-badge)](Tutorials)
+[![Next Apriltag Detection](https://img.shields.io/badge/Next-Apriltag%20Detection-1f6feb?style=for-the-badge)](ATagDetection)
