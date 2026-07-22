@@ -34,7 +34,7 @@ Once parts are ready, follow the step-by-step [**Assembly Guide**](Assembly-Guid
 
 | # | Tutorial |
 | --- | --- |
-| 1 | [Detecting an AprilTag cube from camera](ATagDetection) |
+| 1 | [Through the Looking Glass](Tutorial-1) |
 | 2 | [Getting the pose of an AprilTag cube](ATagPose) |
 | 3 | [Visualizing the pose of an AprilTag (optional)](ATagPoseViz) |
 | 4 | [Facing AprilTag using wheels](FaceATagWheels) |

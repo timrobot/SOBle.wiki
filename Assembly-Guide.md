@@ -449,4 +449,4 @@ If you plan to add the **Raspi camera attachment**, print [`SO-ARM101_IMX708_wri
 ---
 
 [![Back to Home](https://img.shields.io/badge/Back-Home-2da44e?style=for-the-badge)](Home)
-[![Next Tutorial 1 - Into the Looking Glass](https://img.shields.io/badge/Next-Into%20the%20Looking%20Glass-1f6feb?style=for-the-badge)](Tutorial-1.md)
+[![Next Tutorial 1 - Through the Looking Glass](https://img.shields.io/badge/Next-Through%20the%20Looking%20Glass-1f6feb?style=for-the-badge)](Tutorial-1)
