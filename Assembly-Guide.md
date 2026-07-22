@@ -444,9 +444,9 @@ If you plan to add the **Raspi camera attachment**, print [`SO-ARM101_IMX708_wri
 
    (from [`SOBle/raspi/`](https://github.com/timrobot/SOBle/tree/master/raspi/)). Then **shut the Pi down**.
 
-*Optional:* Display an AprilTag such as [this tag16h5 example](https://berndpfrommer.github.io/tagslam_web/media/tag_16h5.png) on your phone — with the Raspi camera attached, you should see the tag detected in the pygame window.
+*Optional:* Display an AprilTag such as [this tag16h5 example](https://berndpfrommer.github.io/tagslam_web/media/tag_16h5.png) on your phone — with the Raspi camera attached, you should see the tag detected in the UI.
 
 ---
 
 [![Back to Home](https://img.shields.io/badge/Back-Home-2da44e?style=for-the-badge)](Home)
-[![Next Apriltag Detection](https://img.shields.io/badge/Next-Apriltag%20Detection-1f6feb?style=for-the-badge)](ATagDetection)
+[![Next Tutorial 1 - Into the Looking Glass](https://img.shields.io/badge/Next-Into%20the%20Looking%20Glass-1f6feb?style=for-the-badge)](Tutorial-1.md)
