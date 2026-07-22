@@ -1,3 +1,41 @@
+## Required STL Print List
+
+| STL part | Qty | Repo link |
+| ---- | --- | ---- |
+| Supported Ball Bearing.stl | 24 | [Supported Ball Bearing.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Supported%20Ball%20Bearing.stl) |
+| Omni Wheel Core.stl | 2 | [Omni Wheel Core.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Core.stl) |
+| Bearing Inner Ring.stl | 4 | [Bearing Inner Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Bearing%20Inner%20Ring.stl) |
+| Ball Retainer.stl | 4 | [Ball Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Ball%20Retainer.stl) |
+| Roller.stl | 20 | [Roller.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Roller.stl) |
+| Omni Wheel Frame.stl | 4 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
+| Hub Retaining Ring.stl | 4 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
+| Rear Base.stl | 2 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
+| Main Base Bolt.stl | 6 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
+| Rear Deadwheel Bracket.stl | 2 | [Rear Deadwheel Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Deadwheel%20Bracket.stl) |
+| Rear Wheel Nut.stl | 2 | [Rear Wheel Nut.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Wheel%20Nut.stl) |
+| Servo Coupler.stl | 2 | [Servo Coupler.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Servo%20Coupler.stl) |
+| Servo Bracket Left.stl | 1 | [Servo Bracket Left.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Left.stl) |
+| Servo Bracket Right.stl | 1 | [Servo Bracket Right.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Right.stl) |
+| Arm Base.stl | 2 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
+| Wheel Bearing Bracket Left.stl | 1 | [Wheel Bearing Bracket Left.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Left.stl) |
+| Wheel Bearing Bracket Right.stl | 1 | [Wheel Bearing Bracket Right.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Right.stl) |
+| Front Axle Halve.stl | 4 | [Front Axle Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Front%20Axle%20Halve.stl) |
+| Front Drive Bolt.stl | 2 | [Front Drive Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Front%20Drive%20Bolt.stl) |
+| Arm Retainer Pin Halve.stl | 8 | [Arm Retainer Pin Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Retainer%20Pin%20Halve.stl) |
+| Arm Pin Half Bracket.stl | 4 | [Arm Pin Half Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Pin%20Half%20Bracket.stl) |
+| Arm Pin Mini Bracket.stl | 4 | [Arm Pin Mini Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Pin%20Mini%20Bracket.stl) |
+| Arm Pin Bolt.stl | 4 | [Arm Pin Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Arm%20Pin%20Bolt.stl) |
+| ESP32 Mount.stl | 1 | [ESP32 Mount.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/ESP32%20Mount.stl) |
+| ESP32 Bolt.stl | 1 | [ESP32 Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/ESP32%20Bolt.stl) |
+| Bus Adapter Bracket.stl | 1 | [Bus Adapter Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket.stl) |
+| Bus Adapter Clamping Foot.stl | 2 | [Bus Adapter Clamping Foot.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Clamping%20Foot.stl) |
+| Bus Adapter Clamp Bolt.stl | 2 | [Bus Adapter Clamp Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Clamp%20Bolt.stl) |
+| Bus Adapter Bracket Top.stl | 1 | [Bus Adapter Bracket Top.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Top.stl) |
+| Bus Adapter Bracket Bottom.stl | 1 | [Bus Adapter Bracket Bottom.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Bottom.stl) |
+| Bus Adapter Bracket Retainer.stl | 1 | [Bus Adapter Bracket Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Retainer.stl) |
+| Bus Adapter Retainer Bolt.stl | 1 | [Bus Adapter Retainer Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Retainer%20Bolt.stl) |
+| Battery Lock.stl | 1 | [Battery Lock.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Battery%20Lock.stl) |
+
 Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOBle#sourcing-parts), then print the 3D parts from [STL/](https://github.com/timrobot/SOBle/tree/master/STL/) and follow the steps below.
 
 ---
@@ -7,10 +45,10 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Ball bearing | 6 | [Supported Ball Bearing.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Supported%20Ball%20Bearing.stl) |
-| Omniwheel core | 1 | [Omni Wheel Core.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Core.stl) |
-| Bearing inner ring | 1 | [Bearing Inner Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Bearing%20Inner%20Ring.stl) |
-| Ball retainer | 1 | [Ball Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Ball%20Retainer.stl) |
+| Ball bearing | 12 | [Supported Ball Bearing.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Supported%20Ball%20Bearing.stl) |
+| Omniwheel core | 2 | [Omni Wheel Core.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Core.stl) |
+| Bearing inner ring | 2 | [Bearing Inner Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Bearing%20Inner%20Ring.stl) |
+| Ball retainer | 2 | [Ball Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Ball%20Retainer.stl) |
 
 
 **Assembly**
@@ -36,15 +74,15 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Filament cut to 29 cm | 1 | Roller axle material |
-| Roller | 5 | [Roller.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Roller.stl) |
-| Omniwheel frame side | 2 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
-| Hub retaining ring | 1 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
+| Filament cut to 29 cm | 4 | Roller axle "shaft" |
+| Roller | 20 | [Roller.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Roller.stl) |
+| Omniwheel frame side | 4 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
+| Hub retaining ring | 4 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
 
 
 **Assembly**
 
-1. Slide the **five rollers** onto the **29 cm filament**, spacing them evenly.
+1. Slide **five rollers** onto a **29 cm filament**, spacing them evenly.
 
    <img src="images/2a.png" height="280" alt="Step 2a">
 
@@ -67,11 +105,11 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Rear base | 1 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
-| Main base bolt | 1 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
-| Rear deadwheel bracket | 1 | [Rear Deadwheel Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Deadwheel%20Bracket.stl) |
-| Rear wheel nut | 1 | [Rear Wheel Nut.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Wheel%20Nut.stl) |
-| Omni wheel | 1 | From Steps 1–2 |
+| Rear base | 2 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
+| Main base bolt | 2 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
+| Rear deadwheel bracket | 2 | [Rear Deadwheel Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Deadwheel%20Bracket.stl) |
+| Rear wheel nut | 2 | [Rear Wheel Nut.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Wheel%20Nut.stl) |
+| Omni wheel | 2 | From Steps 1–2 |
 
 
 **Assembly**
@@ -93,14 +131,14 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Feetech STS3215 servo (1/345) | 1 | From [sourcing table](https://github.com/timrobot/SOBle#sourcing-parts) |
-| STS drive plate | 1 | |
-| Phillips screw | 1 | |
-| M3 × 5 mm screw | 4 | |
-| Servo coupler | 1 | [Servo Coupler.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Front%20Axle/Servo%20Coupler.stl) |
-| Servo bracket | 1 | [Left](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Left.stl) · [Right](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Right.stl) |
-| Arm base | 1 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
-| Main base bolt | 1 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
+| Feetech STS3215 servo (1/345) | 2 | From [sourcing table](https://github.com/timrobot/SOBle#sourcing-parts) |
+| STS drive plate | 2 | |
+| Phillips screw | 2 | |
+| M3 × 5 mm screw | 8 | |
+| Servo coupler | 2 | [Servo Coupler.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Servo%20Coupler.stl) |
+| Servo bracket | 1 each | [Left](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Left.stl) · [Right](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Right.stl) |
+| Arm base | 2 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
+| Main base bolt | 2 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
 
 
 **Assembly**
@@ -126,10 +164,10 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Ball bearing | 6 | [Supported Ball Bearing.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Supported%20Ball%20Bearing.stl) |
-| Bearing inner ring | 1 | [Bearing Inner Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Bearing%20Inner%20Ring.stl) |
-| Wheel bearing bracket | 1 | [Left](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Left.stl) · [Right](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Right.stl) |
-| Ball retainer | 1 | [Ball Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Ball%20Retainer.stl) |
+| Ball bearing | 12 | [Supported Ball Bearing.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Supported%20Ball%20Bearing.stl) |
+| Bearing inner ring | 2 | [Bearing Inner Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Bearing%20Inner%20Ring.stl) |
+| Wheel bearing bracket | 1 each | [Left](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Left.stl) · [Right](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Right.stl) |
+| Ball retainer | 2 | [Ball Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Ball%20Retainer.stl) |
 
 
 **Assembly**
@@ -150,16 +188,16 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
 ---
 
-## Step 6 — Front wheel assembly
+## Step 6 — Front wheel assembly (VEX)
 
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Traction servo assembly | 1 | From Step 4 |
-| Traction wheel bearing | 1 | From Step 5 |
-| VEX shaft half | 1 | [Front Axle Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Front%20Axle%20Halve.stl) |
-| VEX Traction Wheel | 1 | [VEX item 276-1497](https://www.vexrobotics.com/wheels.html) |
-| Front drive bolt | 1 | [Front Drive Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Front%20Drive%20Bolt.stl) |
+| Traction servo assembly | 2 | From Step 4 |
+| Traction wheel bearing | 2 | From Step 5 |
+| VEX shaft half | 4 | [Front Axle Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Front%20Axle%20Halve.stl) |
+| VEX Traction Wheel | 2 | [VEX item 276-1497](https://www.vexrobotics.com/wheels.html) |
+| Front drive bolt | 2 | [Front Drive Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Front%20Drive%20Bolt.stl) |
 | Main base bolt | 2 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
 
 
@@ -188,10 +226,10 @@ Build the follower arm per the official [LeRobot SO-101 assembly guide](https://
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Arm retainer pin | 4 | [Arm Retainer Pin Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Retainer%20Pin%20Halve.stl) |
-| Arm pin half bracket | 1 | [Arm Pin Half Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Pin%20Half%20Bracket.stl) |
-| Arm pin mini bracket | 1 | [Arm Pin Mini Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Pin%20Mini%20Bracket.stl) |
-| Arm pin bolt | 1 | [Arm Pin Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Arm%20Pin%20Bolt.stl) |
+| Arm retainer pin | 8 | [Arm Retainer Pin Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Retainer%20Pin%20Halve.stl) |
+| Arm pin half bracket | 4 | [Arm Pin Half Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Pin%20Half%20Bracket.stl) |
+| Arm pin mini bracket | 4 | [Arm Pin Mini Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Retainer/Arm%20Pin%20Mini%20Bracket.stl) |
+| Arm pin bolt | 4 | [Arm Pin Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Arm%20Pin%20Bolt.stl) |
 
 
 **Assembly**
@@ -217,7 +255,7 @@ Build the follower arm per the official [LeRobot SO-101 assembly guide](https://
 The two **Feetech STS3215** traction-wheel servos ship with the factory ID. Each must be set to **ID 7 (left)** and **ID 8 (right)** before the robot is wired up. Use the **SO101 Driver board** (not the LCD board) and keep the **two jumpers on B** until the end of this section.
 
 1. Plug a **USB-C** cable from your computer into the **SO101 Driver board**.
-2. Plug in the **barrel jack** (UBEC / bench power — do not connect the battery yet if you are still on the bench).
+2. Plug in the **barrel jack** (battery / bench power) to the Driver Board.
 3. Go to https://timrobot.github.io/SOBle/ on Google Chrome. Accept all permissions.
 4. Connect to the Driver board's port on the upper right hand corner by clicking on the *Leader Port* dropdown and selecting the proper port.
 
