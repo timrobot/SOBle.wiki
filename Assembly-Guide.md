@@ -9,14 +9,14 @@
 | Roller.stl | 20 | [Roller.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Roller.stl) |
 | Omni Wheel Frame.stl | 4 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
 | Hub Retaining Ring.stl | 4 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
-| Rear Base.stl | 2 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
+| Rear Base.stl | 1 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
 | Main Base Bolt.stl | 6 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
 | Rear Deadwheel Bracket.stl | 2 | [Rear Deadwheel Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Deadwheel%20Bracket.stl) |
 | Rear Wheel Nut.stl | 2 | [Rear Wheel Nut.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Wheel%20Nut.stl) |
 | Servo Coupler.stl | 2 | [Servo Coupler.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Servo%20Coupler.stl) |
 | Servo Bracket Left.stl | 1 | [Servo Bracket Left.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Left.stl) |
 | Servo Bracket Right.stl | 1 | [Servo Bracket Right.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Right.stl) |
-| Arm Base.stl | 2 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
+| Arm Base.stl | 1 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
 | Wheel Bearing Bracket Left.stl | 1 | [Wheel Bearing Bracket Left.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Left.stl) |
 | Wheel Bearing Bracket Right.stl | 1 | [Wheel Bearing Bracket Right.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Wheel%20Bearing%20Bracket%20Right.stl) |
 | Front Axle Halve.stl | 4 | [Front Axle Halve.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Front%20Axle%20Halve.stl) |
@@ -105,7 +105,7 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
 | Part | Qty | Notes |
 | ---- | --- | ----- |
-| Rear base | 2 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
+| Rear base | 1 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
 | Main base bolt | 2 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
 | Rear deadwheel bracket | 2 | [Rear Deadwheel Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Deadwheel%20Bracket.stl) |
 | Rear wheel nut | 2 | [Rear Wheel Nut.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Wheel%20Nut.stl) |
@@ -137,7 +137,7 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 | M3 × 5 mm screw | 8 | |
 | Servo coupler | 2 | [Servo Coupler.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Servo%20Coupler.stl) |
 | Servo bracket | 1 each | [Left](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Left.stl) · [Right](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Right.stl) |
-| Arm base | 2 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
+| Arm base | 1 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
 | Main base bolt | 2 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
 
 
