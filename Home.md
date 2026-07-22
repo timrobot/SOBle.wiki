@@ -20,13 +20,13 @@ The viewer is located at [**timrobot.github.io/SOBle**](https://timrobot.github.
 
 ### Source the Parts
 
-To build the SO101 Platform, follow the [SOBle README Parts Table](https://github.com/timrobot/SOBle#sourcing-parts). It contains the bill of materials with buy links, optional Raspberry Pi + camera parts, and pointers to the 3D print files in [STL/](https://github.com/timrobot/SOBle/tree/master/STL/). Print files assume roughly 1–2 kg of PLA. We highly recommend a printer with a bed size of at least 200mm x 200mm.
+To build the SO101 Platform, follow the [SOBle README Parts Table](https://github.com/timrobot/SOBle#sourcing-parts). It contains the bill of materials with buy links, along with optional Raspberry Pi + camera parts as well. Print files assume roughly 1–2 kg of PLA. We highly recommend a printer with a bed size of at least 200mm x 200mm.
 
 The **SO101 follower arm** (Feetech servos and controller) are purchased separately from the platform electronics in that table. You can find those parts [here](https://github.com/TheRobotStudio/SO-ARM100).
 
 ### Assembly
 
-Once parts and prints are ready, follow the step-by-step [**Assembly Guide**](Assembly-Guide).
+Once parts are ready, follow the step-by-step [**Assembly Guide**](Assembly-Guide).
 
 ---
 
