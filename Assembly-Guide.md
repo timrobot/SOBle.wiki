@@ -15,6 +15,7 @@
 | Rear Deadwheel Bracket | 2 | [Rear Deadwheel Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Deadwheel%20Bracket.stl) |
 | Rear Wheel Nut | 2 | [Rear Wheel Nut.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Wheel%20Nut.stl) |
 | Servo Coupler | 2 | [Servo Coupler.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Servo%20Coupler.stl) |
+| Servo Clamp | 2 | [Servo Clamp.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Clamp.stl) |
 | Servo Bracket Left | 1 | [Servo Bracket Left.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Left.stl) |
 | Servo Bracket Right | 1 | [Servo Bracket Right.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Right.stl) |
 | Arm Base | 1 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
@@ -137,6 +138,7 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 | Phillips screw | 2 | |
 | M3 × 5 mm screw | 8 | |
 | Servo coupler | 2 | [Servo Coupler.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/VEX%20Front%20Axle/Servo%20Coupler.stl) |
+| Servo clamp | 2 | [Servo Clamp.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Clamp.stl) |
 | Servo bracket | 1 each | [Left](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Left.stl) · [Right](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Front%20Drive/Servo%20Bracket%20Right.stl) |
 | Arm base | 1 | [Arm Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Arm%20Base.stl) |
 | Main base bolt | 2 | [Main Base Bolt v2.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt%20v2.stl) |
@@ -152,7 +154,11 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
    <img src="images/4b.png" height="280" alt="Step 4b">
 
-3. Place the **arm base** on top of the **servo bracket**. Run the **main base bolt** through the **arm base** and tighten it on the **servo bracket**.
+3. Attach the **servo clamp** to the back of the servo using **two of the servo's screws**.
+
+   <img src="images/ServoClamp.png" height="280" alt="Servo Clamp">
+
+4. Place the **arm base** on top of the **servo bracket**. Run the **main base bolt** through the **arm base** and tighten it on the **servo bracket**.
 
    <img src="images/4c.png" height="280" alt="Step 4c">
 
