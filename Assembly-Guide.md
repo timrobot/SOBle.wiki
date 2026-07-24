@@ -7,7 +7,7 @@
 | Bearing Inner Ring.stl | 4 | [Bearing Inner Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Bearing%20Inner%20Ring.stl) |
 | Ball Retainer.stl | 4 | [Ball Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bearing/Ball%20Retainer.stl) |
 | Roller.stl | 20 | [Roller.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Roller.stl) |
-| Omni Wheel Frame.stl | 4 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
+| Omni Wheel Frame.stl | 8 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
 | Hub Retaining Ring.stl | 4 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
 | Rear Base.stl | 1 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
 | Main Base Bolt.stl | 6 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
@@ -76,7 +76,7 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 | ---- | --- | ----- |
 | Filament cut to 29 cm | 4 | Roller axle "shaft" |
 | Roller | 20 | [Roller.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Roller.stl) |
-| Omniwheel frame side | 4 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
+| Omniwheel frame side | 8 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
 | Hub retaining ring | 4 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
 
 
@@ -86,7 +86,7 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 
    <img src="images/2a.png" height="280" alt="Step 2a">
 
-2. Clamp the **filament** between the **two omniwheel frame sides**.
+2. Clamp the **filament** between two of the **omniwheel frame sides**.
 
    <img src="images/2b.png" height="280" alt="Step 2b">
 
