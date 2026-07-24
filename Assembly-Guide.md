@@ -30,7 +30,7 @@
 | ESP32 Bolt | 1 | [ESP32 Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/ESP32%20Bolt.stl) |
 | Bus Adapter Bracket | 1 | [Bus Adapter Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket.stl) |
 | Bus Adapter Clamping Foot | 2 | [Bus Adapter Clamping Foot.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Clamping%20Foot.stl) |
-| Bus Adapter Clamp Bolt | 2 | [Bus Adapter Clamp Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Clamp%20Bolt.stl) |
+| Bus Adapter Clamp Bolt | 1 | [Bus Adapter Clamp Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Clamp%20Bolt.stl) |
 | Bus Adapter Bracket Top | 1 | [Bus Adapter Bracket Top.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Top.stl) |
 | Bus Adapter Bracket Bottom | 1 | [Bus Adapter Bracket Bottom.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Bottom.stl) |
 | Bus Adapter Bracket Retainer | 1 | [Bus Adapter Bracket Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Retainer.stl) |
@@ -337,7 +337,7 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
 | ESP32 bolt | 1 | [ESP32 Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/ESP32%20Bolt.stl) |
 | Bus adapter | 1 | [Bus Adapter Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket.stl) |
 | Bus adapter clamping foot | 2 | [Bus Adapter Clamping Foot.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Clamping%20Foot.stl) |
-| Bus adapter clamp bolt | 2 | [Bus Adapter Clamp Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Clamp%20Bolt.stl) |
+| Bus adapter clamp bolt | 1 | [Bus Adapter Clamp Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Clamp%20Bolt.stl) |
 | Bus adapter bracket top | 1 | [Bus Adapter Bracket Top.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Top.stl) |
 | Bus adapter bracket bottom | 1 | [Bus Adapter Bracket Bottom.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Bottom.stl) |
 | SO101 Driver board | 1 | From SO101 follower arm |
