@@ -11,13 +11,13 @@ Now, you've probably encountered something like this before in the everyday QR c
 
 This is where a specialized fiducial marker, like an AprilTag, comes to the rescue.
 
-Instead of storing tons of text, an AprilTag is deliberately kept simple. It's just a bold, high-contrast black-and-white grid framed by a thick, dark square border. Because it’s so distinct, the robot can skip processing the messy room and perform two blazing-fast tricks:
+Instead of storing tons of text, an AprilTag is deliberately kept simple. It's just a bold, high-contrast black-and-white grid framed by a thick, dark square border. Because it's so distinct, the robot can skip processing the messy room and perform two blazing-fast tricks:
 
 - Edge Detection: The robot scans the image specifically for the extreme jump where dark black pixels meet bright white pixels. In an instant, it cuts through all the background clutter and finds the tag.
 
 - Corner Detection: Next, it locks onto the four sharp corners of that outer square border.
 
-Here is the clever part: the robot already knows that the physical tag is a flat, perfect square. So, if those four corners look stretched, tilted, or squished in the camera frame, the robot’s software uses simple geometry to figure out why. In just a couple of milliseconds, it calculates the exact distance, angle, and 3D tilt of the tag.
+Here is the clever part: the robot already knows that the physical tag is a flat, perfect square. So, if those four corners look stretched, tilted, or squished in the camera frame, the robot's software uses simple geometry to figure out why. In just a couple of milliseconds, it calculates the exact distance, angle, and 3D tilt of the tag.
 
 No massive computer needed. With just four high-contrast corners and a little math, our tiny robot instantly knows where it is and where it needs to go.
 
@@ -30,7 +30,7 @@ Go to the [UI](https://timrobot.github.io/SOBle/) and connect to your robot. Mak
 
 > Note: This section is *Python-heavy*. Proceed at your own risk.
 
-#### Prerequisites
+### Prerequisites
 
 Before we proceed, install the following:
 
@@ -38,7 +38,7 @@ Before we proceed, install the following:
 pip install numpy opencv-python
 ```
 
-#### Getting Raw Values
+### Getting Raw Values
 
 Copy & paste the following into a new file:
 
@@ -70,7 +70,8 @@ Sitting right next to those clear numbers is a intimidating 3x3 matrix labeled "
 
 To make sense of it, we have to start with a concept that sounds a bit mind-bending at first: the idea of axes existing in a whole different *Frame of Reference*.
 
-#### Change Your Viewpoint and the Landscape Becomes Friendlier
+### Change Your Viewpoint and the Landscape Becomes Friendlier
+
 A *Frame of Reference* is essentially a fancy term for point of view - if you were hanging upside down, your **up** (`+z`) would be the ground, whereas your friend's **up** (`+z`) would be the sky. And if you spun yourself rightside up then turned around to look at your friend, your **left** (`-x`) would be your friend's **right** (`+x`).
 
 The Apriltag, we will soon discover, is also quite unusual - if you chose `+y` to be forward, then the Apriltag's **up** (`+z`) is actually **forward** (`+y`), and its **forward** (`+y`) is actually **down** (`-z`).
@@ -79,7 +80,8 @@ As it turns out, our cameras are the same type of unusual as the Apriltag—`+x`
 
 You may wonder which came first—the camera or the tag. And while in other scenarios (such as that between the egg and the chicken) the answer may not be as clear, in this case its the camera.
 
-#### Say it Sideways
+### Say it Sideways
+
 Let's now take a look back at that pesky *Rotation* matrix. As it turns out (and pay close attention)—the Rotation matrix of the tag also has `+x` `+y` and `+z` axes:
 
 $$
@@ -92,19 +94,41 @@ $$
 
 You may now at this point have more questions than clarity. Why are there 3 numbers for a `+x`? What does this mean?
 
-I will say it first, and then show you. A rotation matrix shows the *relative* axis position with respect to the parent axis. So the $$\begin{bmatrix} x_0 \\ x_1 \\ x_2 \end{bmatrix}$$
+I will say it first, and then show you. A rotation matrix shows the *relative* axis position with respect to the parent axis. So the
+
+$$
+\begin{bmatrix} x_0 \\ x_1 \\ x_2 \end{bmatrix}
+$$
 
 vector is actually the tag's `+x` axis relative to the camera's `+x` axis.
 
-So, if the tag is perfectly aligned with the camera (no rotation), then its `+x` axis will be perfectly aligned with the camera's `+x` axis: $$\begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}$$ However, if the tag is rotated 90 degrees counterclockwise, then the `+x` should be aligned with the `-y` axis of the camera: $$\begin{bmatrix} 0 \\ -1 \\ 0 \end{bmatrix}$$
+So, if the tag is perfectly aligned with the camera (no rotation), then its `+x` axis will be perfectly aligned with the camera's `+x` axis:
 
-Or if the tag was rotated 90 degrees clockwise, then the `+x` axis of the tag would look like $$\begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix}$$.
+$$
+\begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}
+$$
 
-Similarly, the translation is the position of the tag in the camera's Frame of Reference: $$\begin{bmatrix} x \\ y \\ z \end{bmatrix}$$
+However, if the tag is rotated 90 degrees counterclockwise, then the `+x` should be aligned with the `-y` axis of the camera:
+
+$$
+\begin{bmatrix} 0 \\ -1 \\ 0 \end{bmatrix}
+$$
+
+Or if the tag was rotated 90 degrees clockwise, then the `+x` axis of the tag would look like:
+
+$$
+\begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix}
+$$
+
+Similarly, the translation is the position of the tag in the camera's Frame of Reference:
+
+$$
+\begin{bmatrix} x \\ y \\ z \end{bmatrix}
+$$
 
 Meaning that if `y=1`, then the tag is 1 unit below the camera.
 
 ---
 
-[![Back to Assembly](https://img.shields.io/badge/Back-Assembly%20Guide-2da44e?style=for-the-badge)](Assembly-Guide.md)
-[![Next Tutorial 2 - ATagPose](https://img.shields.io/badge/Next-ATagPose-1f6feb?style=for-the-badge)](ATagPose.md)
+[![Back to Assembly](https://img.shields.io/badge/Back-Assembly%20Guide-2da44e?style=for-the-badge)](Assembly-Guide)
+[![Next Tutorial 2 - ATagPose](https://img.shields.io/badge/Next-ATagPose-1f6feb?style=for-the-badge)](ATagPose)

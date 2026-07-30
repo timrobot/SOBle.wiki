@@ -91,6 +91,11 @@ Purchase the electronics in the [sourcing table](https://github.com/timrobot/SOB
 2. Clamp the **filament** between two of the **omniwheel frame sides**.
 
    <img src="images/2b.png" height="280" alt="Step 2b">
+   
+It may be helpful to place bits of CA (super glue) on each of the shafts so that the filament can stick to the **omniwheel frame**. You can also put a drop of CA right below the shaft so that the two frame halves stick together.
+
+   <img src="images/CABearing.png" height="280" alt="Step 2b">
+   <br/><sub>Image attributed to [@kitchencamaro](https://github.com/kitchencamaro)</sub>
 
 3. Place the clamped frame onto the **omniwheel core** and secure it with the **hub retaining ring**.
 
