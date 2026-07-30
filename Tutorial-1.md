@@ -97,7 +97,11 @@ You may now at this point have more questions than clarity. Why are there 3 numb
 I will say it first, and then show you. A rotation matrix shows the *relative* axis position with respect to the parent axis. So the
 
 $$
-\begin{bmatrix} x_0 \\ x_1 \\ x_2 \end{bmatrix}
+\begin{bmatrix}
+x_0 \\
+x_1 \\
+x_2
+\end{bmatrix}
 $$
 
 vector is actually the tag's `+x` axis relative to the camera's `+x` axis.
