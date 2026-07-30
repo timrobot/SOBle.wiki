@@ -125,7 +125,7 @@ It may be helpful to place bits of CA (super glue) on each of the shafts so that
 
    <img src="images/3a.png" height="280" alt="Step 3a">
 
-2. Slide the **omni wheel** onto the rear axle and tighten the **rear wheel nut**. Note that the pointy bits of the hub retaining ring should be facing **outside**, and the flat circular face of the hub retaining ring should be facing **inside**. 
+2. Slide the **omni wheel** onto the rear axle and tighten the **rear wheel nut**. Note that the pointy bits of the ball retainer should be facing **outside**, and the flat circular face of the ball retainer should be facing **inside**. 
 
    <img src="images/3b.png" height="280" alt="Step 3b">
 
@@ -215,7 +215,7 @@ It may be helpful to place bits of CA (super glue) on each of the shafts so that
 
 **Assembly**
 
-1. Insert the **VEX shaft half** into the **VEX Traction Wheel**, then into the **traction wheel bearing**. Note that the pointy bits of the hub retaining ring should be facing **outside**, and the flat circular face of the hub retaining ring should be facing **inside**.
+1. Insert the **VEX shaft half** into the **VEX Traction Wheel**, then into the **traction wheel bearing**. Note that the pointy bits of the ball retainer should be facing **outside**, and the flat circular face of the ball retainer should be facing **inside**.
 
    <img src="images/6a.png" height="280" alt="Step 6a">
 
