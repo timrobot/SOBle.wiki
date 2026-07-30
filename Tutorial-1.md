@@ -109,25 +109,41 @@ vector is actually the tag's `+x` axis relative to the camera's `+x` axis.
 So, if the tag is perfectly aligned with the camera (no rotation), then its `+x` axis will be perfectly aligned with the camera's `+x` axis:
 
 $$
-\begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}
+\begin{bmatrix}
+1 \\
+0 \\
+0
+\end{bmatrix}
 $$
 
 However, if the tag is rotated 90 degrees counterclockwise, then the `+x` should be aligned with the `-y` axis of the camera:
 
 $$
-\begin{bmatrix} 0 \\ -1 \\ 0 \end{bmatrix}
+\begin{bmatrix}
+0 \\
+-1 \\
+0
+\end{bmatrix}
 $$
 
 Or if the tag was rotated 90 degrees clockwise, then the `+x` axis of the tag would look like:
 
 $$
-\begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix}
+\begin{bmatrix}
+0 \\
+1 \\
+0
+\end{bmatrix}
 $$
 
 Similarly, the translation is the position of the tag in the camera's Frame of Reference:
 
 $$
-\begin{bmatrix} x \\ y \\ z \end{bmatrix}
+\begin{bmatrix}
+x \\
+y \\
+z
+\end{bmatrix}
 $$
 
 Meaning that if `y=1`, then the tag is 1 unit below the camera.
