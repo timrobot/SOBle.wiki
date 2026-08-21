@@ -246,19 +246,21 @@ Build the follower arm per the official [LeRobot SO-101 assembly guide](https://
 
 **Assembly**
 
-1. Mount the **base of the SO101 follower arm** to the chassis. Insert all **four arm retainer pins** all the way into the holes.
+1. Home each **leader** and **follower** joint at that joint’s midpoint. Open the **settings** icon on the bottom right, select each servo ID in turn, move the joint to its midpoint, and press **Set Home Position**.
+
+2. Mount the **base of the SO101 follower arm** to the chassis. Insert all **four arm retainer pins** all the way into the holes.
 
    <img src="images/7a.png" height="280" alt="Step 7a">
 
-2. Insert the **arm pin half bracket** on one of the pins on the bottom of the chassis and rotate it until it reaches the back.
+3. Insert the **arm pin half bracket** on one of the pins on the bottom of the chassis and rotate it until it reaches the back.
 
    <img src="images/7b.png" height="280" alt="Step 7b">
 
-3. Push the **arm pin mini bracket** into place and fasten using the **arm pin bolt**.
+4. Push the **arm pin mini bracket** into place and fasten using the **arm pin bolt**.
 
    <img src="images/7c.png" height="280" alt="Step 7c">
 
-4. Repeat **7.2 and 7.3** for all pins.
+5. Repeat **7.3 and 7.4** for all pins.
 
 ---
 
@@ -292,7 +294,7 @@ The two **Feetech STS3215** traction-wheel servos ship with the factory ID. Each
 
 ---
 
-## Step 9 — Install SOBle and flash firmware
+## Step 9 — Clone SOBle and flash firmware
 
 <img src="images/esp32s3lcd.png" height="280" alt="ESP32-S3 LCD board">
 

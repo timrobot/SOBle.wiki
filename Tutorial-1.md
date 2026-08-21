@@ -1,4 +1,4 @@
-# Through the Looking Glass
+# Into the Looking Glass
 
 ## Preface
 When we look around, we see a world full of rich detail—faces, text, colors, and shapes. For us, figuring out where we want to go or what to eat can be as simple as reading a sign or spotting a landmark. Our brains process all of that context instantly and effortlessly.
@@ -19,28 +19,16 @@ Instead of storing tons of text, an AprilTag is deliberately kept simple. It's j
 
 Here is the clever part: the robot already knows that the physical tag is a flat, perfect square. So, if those four corners look stretched, tilted, or squished in the camera frame, the robot's software uses simple geometry to figure out why. In just a couple of milliseconds, it calculates the exact distance, angle, and 3D tilt of the tag.
 
-No massive computer needed. With just four high-contrast corners and a little math, our tiny robot instantly knows where it is and where it needs to go.
+No massive computer needed. With just four high-contrast corners and a little math, our tiny robot can start to explore the world.
 
-## The Looking Glass
-If we truly wish to look through the robot's lens, we can first connect through it on the UI.
+## The Little Robot's World
+With the help of a little bit of graphics, we too can see what our little robot sees.
 
-Go to the [UI](https://timrobot.github.io/SOBle/) and connect to your robot. Make sure the Raspberry Pi and Camera and working. Now place a cube in front of the camera. You should be able to see the tag that was detected.
+Go to the [UI](https://timrobot.github.io/SOBle/) and connect to your robot. Make sure the Raspberry Pi and camera are working. Now place a cube in front of the camera. With enough moving around, you may be able to see the tag of *one* of the faces of the cube.
 
-## What We Found There
+## Diving Head First
 
-> Note: This section is *Python-heavy*. Proceed at your own risk.
-
-### Prerequisites
-
-Before we proceed, install the following:
-
-```sh
-pip install numpy opencv-python
-```
-
-### Getting Raw Values
-
-Copy & paste the following into a new file:
+While it is nice to see what our robot sees through the UI, its hard to do much more, especially if we wanted to make our robot a bit more clever. We will still have to rely on good old fashioned code to unlock more potential. To do this, copy & paste the following into a new file:
 
 ```python
 from soble import SO101Platform
@@ -60,7 +48,7 @@ if __name__ == "__main__":
       )
 ```
 
-Place an Apriltag cube in front of the camera. If the cube is placed correctly, you should be able to see something on the screen.
+Place an Apriltag cube in front of the camera. If the cube is placed correctly, you should be able to see something detected on the screen.
 
 At first glance, a few pieces of this output make total sense. You can easily spot the tag ID—which is 29—and the four pixel coordinates marking its corners in the image: bottom-left, bottom-right, top-right, and top-left. Simple enough.
 
@@ -68,17 +56,21 @@ Then your eyes hit the rest of the printout, and things get weird.
 
 Sitting right next to those clear numbers is a intimidating 3x3 matrix labeled "Rotation", followed by a 3x1 vector labeled "Translation". If your idea of rotation involves clean degrees or basic geometry, this block of nine floating-point numbers looks less like math and more like gobbley-dook. How on earth does a grid of nine random numbers tell anyone—let alone a robot—which way a tag is pointing?
 
-To make sense of it, we have to start with a concept that sounds a bit mind-bending at first: the idea of axes existing in a whole different *Frame of Reference*.
+To make sense of it, you will need to try your best to change your point of view.
 
-### Change Your Viewpoint and the Landscape Becomes Friendlier
+### How to Change Your Point of View
 
-A *Frame of Reference* is essentially a fancy term for point of view - if you were hanging upside down, your **up** (`+z`) would be the ground, whereas your friend's **up** (`+z`) would be the sky. And if you spun yourself rightside up then turned around to look at your friend, your **left** (`-x`) would be your friend's **right** (`+x`).
+Imagine yourself hanging upside down, at least relative to a friend of yours. Your **up** (`+z`) would be the ground, whereas your friend's **up** (`+z`) would be the sky. And if you spun yourself rightside up then turned around to look at your friend, your **left** (`-x`) would be your friend's **right** (`+x`).
 
-The Apriltag, we will soon discover, is also quite unusual - if you chose `+y` to be forward, then the Apriltag's **up** (`+z`) is actually **forward** (`+y`), and its **forward** (`+y`) is actually **down** (`-z`).
+The Apriltag, we will soon discover, is this sort of strange. Let's choose `+y` to be forward. As it turns out the Apriltag's **forward** (`+y`) is actually **down** (`-z`). And since its `+x` is pointing right, its **up** (`+z`) is actually **forward** (`+y`).
 
-As it turns out, our cameras are the same type of unusual as the Apriltag—`+x` would point to your right, `+y` would point **down**, and `+z` forward.
+| Standard | Apriltag |
+|----------|----------|
+| `+x`     | `+x`     |
+| `+y`     | `+z`     |
+| `+z`     | `-y`     |
 
-You may wonder which came first—the camera or the tag. And while in other scenarios (such as that between the egg and the chicken) the answer may not be as clear, in this case its the camera.
+And our cameras are like this too! `+x` would point to your **right**, `+y` would point **down**, and `+z` **forward**.
 
 ### Say it Sideways
 
