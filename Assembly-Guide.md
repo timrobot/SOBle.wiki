@@ -246,7 +246,7 @@ Build the follower arm per the official [LeRobot SO-101 assembly guide](https://
 
 **Assembly**
 
-1. Home each **leader** and **follower** joint at that joint’s midpoint. Open the **settings** icon on the bottom right, select each servo ID in turn, move the joint to its midpoint, and press **Set Home Position**.
+1. For each joint that needs a mid-travel pose, connect that servo, select its ID in **settings**, and press **Center Servo** to drive it to position **2048** (no EEPROM write).
 
 2. Mount the **base of the SO101 follower arm** to the chassis. Insert all **four arm retainer pins** all the way into the holes.
 
@@ -430,7 +430,7 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
 
    ```bash
    cd examples
-   python viz-apriltags.py -p /dev/tty.usbmodem575E0032081 -n Capybara -c config.json
+   python soble-app.py -p /dev/tty.usbmodem575E0032081 -n Capybara -c config.json
    ```
 
    - `-p` — *Leader port* (Linux e.g. `/dev/ttyACM0`, Windows e.g. `COM3`, macOS e.g. `/dev/tty.usbmodem575E0032081`)
