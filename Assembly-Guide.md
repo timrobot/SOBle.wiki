@@ -10,7 +10,7 @@
 | Omni Wheel Frame | 8 | [Omni Wheel Frame.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Omni%20Wheel%20Frame.stl) |
 | Hub Retaining Ring | 4 | [Hub Retaining Ring.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Omni%20Wheel/Hub%20Retaining%20Ring.stl) |
 | Rear Base | 1 | [Rear Base.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Base%20Components/Rear%20Base.stl) |
-| Main Base Bolt | 4 | [Main Base Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt.stl) |
+| Main Base Bolt | 4 | [Main Base Bolt v2.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Main%20Base%20Bolt%20v2.stl) |
 | Rear Drive Bolt | 2 | [Rear Drive Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Rear%20Drive%20Bolt.stl) |
 | Rear Deadwheel Bracket | 2 | [Rear Deadwheel Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Deadwheel%20Bracket.stl) |
 | Rear Wheel Nut | 2 | [Rear Wheel Nut.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Rear%20Deadwheel/Rear%20Wheel%20Nut.stl) |
@@ -31,7 +31,7 @@
 | ESP32 Bolt | 1 | [ESP32 Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/ESP32%20Bolt.stl) |
 | Bus Adapter Bracket | 1 | [Bus Adapter Bracket.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket.stl) |
 | Bus Adapter Clamping Foot | 2 | [Bus Adapter Clamping Foot.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Clamping%20Foot.stl) |
-| Bus Adapter Clamp Bolt | 1 | [Bus Adapter Clamp Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Clamp%20Bolt.stl) |
+| Bus Adapter Clamp Bolt | 2 | [Bus Adapter Clamp Bolt.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bolts/Bus%20Adapter%20Clamp%20Bolt.stl) |
 | Bus Adapter Bracket Top | 1 | [Bus Adapter Bracket Top.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Top.stl) |
 | Bus Adapter Bracket Bottom | 1 | [Bus Adapter Bracket Bottom.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Bottom.stl) |
 | Bus Adapter Bracket Retainer | 1 | [Bus Adapter Bracket Retainer.stl](https://github.com/timrobot/SOBle/blob/master/STL/KiloChassis/Bus%20Adapter/Bus%20Adapter%20Bracket%20Retainer.stl) |
@@ -167,7 +167,7 @@ It may be helpful to place bits of CA (super glue) on each of the shafts so that
 
    <img src="images/4c.png" height="280" alt="Step 4c">
 
-4. Repeat for the other side.
+5. Repeat for the other side.
 
 ---
 
@@ -246,7 +246,27 @@ Build the follower arm per the official [LeRobot SO-101 assembly guide](https://
 
 **Assembly**
 
-1. For each joint that needs a mid-travel pose, connect that servo, select its ID in **settings**, and press **Center Servo** to drive it to position **2048** (no EEPROM write).
+1. Drive every connected joint to mid-travel **2048** before mounting. Use the **SO101 Driver board** (not the LCD board) with the **two jumpers on B**. Keep hands clear: the script moves every servo that answers on the bus.
+
+   1. Plug a **USB-C** cable from your computer into the **SO101 Driver board**.
+   2. Plug in the **barrel jack** (battery / bench power) to the Driver Board.
+   3. Connect the follower-arm servos to the driver bus. Joints that need a mid-travel pose must already have their IDs set.
+   4. **Clone** the SOBle repository on your laptop if you have not already, then install the script dependencies:
+
+      ```bash
+      git clone https://github.com/timrobot/SOBle.git
+      cd SOBle
+      pip install pyserial numpy
+      ```
+
+   5. Note the driver board's serial port (Linux e.g. `/dev/ttyACM0`, Windows e.g. `COM3`, macOS e.g. `/dev/tty.usbmodem575E0032081`), then run:
+
+      ```bash
+      python examples/center-servos.py -c /dev/ttyACM0
+      ```
+
+      Substitute your port for `/dev/ttyACM0`. The script scans IDs `1..253`, lists the servos that exist, and drives those to **2048**. This is a commanded mid-travel pose; it does not write a homing offset.
+   6. Unplug the barrel jack and USB-C cable from the SO101 Driver board.
 
 2. Mount the **base of the SO101 follower arm** to the chassis. Insert all **four arm retainer pins** all the way into the holes.
 
@@ -266,27 +286,29 @@ Build the follower arm per the official [LeRobot SO-101 assembly guide](https://
 
 ## Step 8 — Configuring left and right motors
 
-The two **Feetech STS3215** traction-wheel servos ship with the factory ID. Each must be set to **ID 7 (left)** and **ID 8 (right)** before the robot is wired up. Use the **SO101 Driver board** (not the LCD board) and keep the **two jumpers on B** until the end of this section.
+The two **Feetech STS3215** traction-wheel servos ship with the factory ID. Each must be set to **ID 7 (left)** and **ID 8 (right)** before the robot is wired up. Use the **SO101 Driver board** (not the LCD board) and keep the **two jumpers on B** until the end of this section. Connect **only one** servo at a time: the script writes with broadcast ID `254`.
 
 1. Plug a **USB-C** cable from your computer into the **SO101 Driver board**.
 2. Plug in the **barrel jack** (battery / bench power) to the Driver Board.
-3. Go to https://timrobot.github.io/SOBle/ on Google Chrome. Accept all permissions.
-4. Connect to the Driver board's port on the upper right hand corner by clicking on the *Leader Port* dropdown and selecting the proper port.
+3. **Clone** the SOBle repository on your laptop if you have not already, then install `pyserial`:
 
-<img src="images/InterfaceLeaderSelect.png" height="300" alt="WebUI Interface Leader Port">
+   ```bash
+   git clone https://github.com/timrobot/SOBle.git
+   cd SOBle
+   pip install pyserial
+   ```
 
-5. Click on the settings button on the lower right hand corner.
+4. Note the driver board's serial port (Linux e.g. `/dev/ttyACM0`, Windows e.g. `COM3`, macOS e.g. `/dev/tty.usbmodem575E0032081`), then run:
 
-<img src="images/InterfaceSettings.png" height="300" alt="WebUI Interface Settings">
+   ```bash
+   python examples/configure-left-right.py -c /dev/ttyACM0
+   ```
 
-6. **Left motor only** — plug the left servo into the driver bus, select **7** on the dropdown, **Flash Servo**, then **unplug** the left motor when the script says it succeeded.
+   Substitute your port for `/dev/ttyACM0`.
 
-<img src="images/Flash7.png" height="280" alt="Flash ServoID 7">
-
-7. **Right motor only** — plug the right servo into the driver bus, select **8** on the dropdown, **Flash Servo**, then **unplug** the left motor when the script says it succeeded.
-
-<img src="images/Flash8.png" height="280" alt="Flash ServoID 8">
-
+5. When the script says **Plug in the left motor**, connect **only** the left servo to the driver bus and press Enter. It writes **ID 7**.
+6. When the script says **Unplug the left motor and plug in the right motor**, connect **only** the right servo and press Enter. It writes **ID 8**.
+7. Power-cycle the motors so the new IDs take effect.
 8. **Unplug all power** — disconnect the barrel jack and the USB-C cable from the SO101 Driver board.
 9. Wire **J2** (servo 2) to the **left traction motor**.
 10. Wire the **left traction motor** to the **right traction motor**.
@@ -300,7 +322,7 @@ The two **Feetech STS3215** traction-wheel servos ship with the factory ID. Each
 
 If the board is already on the robot, **do not power the robot**. The SO101 Driver board may be damaged if the robot is powered without a shared ground.
 
-1. **Clone** the SOBle repository on your laptop:
+1. **Clone** the SOBle repository on your laptop if you have not already:
 
    ```bash
    git clone https://github.com/timrobot/SOBle.git
@@ -387,7 +409,7 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
 ## Step 12 — Wiring the arm UART and power
 
 1. Move the **two jumpers** on the SO101 Driver board from **B** to **A**.
-2. Attach the TX/RX jumper headers (or hooks) to the LCB board's right side (**Diagram A**), and then wire them to the SO101 Driver board (**Diagram B**).
+2. Attach the TX/RX jumper headers (or hooks) to the LCD board's right side (**Diagram A**), and then wire them to the SO101 Driver board (**Diagram B**).
 
    <img src="images/UART%20Wiring.png" height="280" alt="Diagram A — UART wiring">
 
@@ -408,28 +430,40 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
 
 ## Step 13 — Controlling the robot
 
-1. Plug the leader arm into your PC or Mac.
-2. Plug the XT60 male connector into the battery's XT60 female socket. **This will power the robot.**
+1. Plug the XT60 male connector into the battery's XT60 female socket. **This will power the robot.** Read the robot name on the OLED.
 
-### WebUI
-3. Go to Google Chrome and **enable** all Bluetooth/BLE flags.
-4. Go to https://timrobot.github.io/SOBle/. Read the robot name on the OLED. Type it in the search bar and press **Connect**.
-5. Control the robot using **WASD** and the **leader arm**.
+### Plugboard
+2. Use desktop Chrome and **enable** all Bluetooth/BLE flags in `chrome://flags`.
+3. Go to https://timrobot.github.io/SOBle/. Click **Start**, then **SO101 BLE**.
+
+   <img src="images/PlugboardStart.png" height="280" alt="Plugboard Start: choose SO101 BLE">
+
+4. Clicking a scene tile starts **simulation**. To drive the real robot, open the scene's **⋯** menu and choose **Start on the real robot**. **Empty** is enough.
+
+   <img src="images/PlugboardRealRobotMenu.png" height="280" alt="Start on the real robot from the scene menu">
+
+5. Click the Bluetooth icon (**Select BLE Connection**) and pick the robot whose name matches the OLED. Then click **Enable**.
+
+   <img src="images/PlugboardScene.png" height="280" alt="Plugboard real-robot scene: BLE, leader, and Enable">
+
+6. Drive with **WASD** or the on-screen joystick.
+7. *Optional.* Plug the leader arm into your PC or Mac, then click the gamepad icon (**Select Leader Connection**) and pick the leader serial port.
 
 ### Python Script
 
 > **WARNING:** When you start the example below, the **follower arm on the robot** will immediately engage to match the joint mapping in your config file. Keep hands clear of the arm and make sure it has room to move before running.
 
-6. Pip install the library if you have not already:
+8. Plug the leader arm into your PC or Mac.
+9. Pip install the library if you have not already:
 
    ```bash
    pip install "soble @ git+https://github.com/timrobot/SOBle.git@master"
    ```
 
-7. Read the robot name on the OLED. Then, on your PC or Mac:
+10. Read the robot name on the OLED. Then, from the cloned repo:
 
    ```bash
-   cd examples
+   cd SOBle/examples
    python soble-app.py -p /dev/tty.usbmodem575E0032081 -n Capybara -c config.json
    ```
 
@@ -437,7 +471,7 @@ If the board is already on the robot, **do not power the robot**. The SO101 Driv
    - `-n` — *Robot name* (e.g. `Capybara`)
    - `-c` — *Config file* — leader/follower joint limits (see [config.json](https://github.com/timrobot/SOBle/blob/master/examples/config.json))
 
-8. Control the robot using **WASD** and the **leader arm**.
+11. Control the robot using **WASD** and the **leader arm**.
 
 ---
 
@@ -449,7 +483,7 @@ If you plan to add the **Raspi camera attachment**, print [`SO-ARM101_IMX708_wri
 
 1. **Camera to Pi** — Connect the **Arducam IMX708** camera module to the **Raspberry Pi Zero 2 W** camera port.
 2. **Mount Pi + camera** — Secure the camera and Pi Zero 2 W to the cam mount.
-3. **SD card** — Flash an SD card with **Raspberry Pi OS**. Setup the WiFi if you require video streaming.
+3. **SD card** — Flash an SD card with **Raspberry Pi OS**.
 4. **AprilTag service** — Boot the Pi, copy the `SOBle/raspi` tree onto it, and run:
 
    ```bash
@@ -458,9 +492,8 @@ If you plan to add the **Raspi camera attachment**, print [`SO-ARM101_IMX708_wri
 
    (from [`SOBle/raspi/`](https://github.com/timrobot/SOBle/tree/master/raspi/)). Then **shut the Pi down**.
 
-*Optional:* Display an AprilTag such as [this tag16h5 example](https://berndpfrommer.github.io/tagslam_web/media/tag_16h5.png) on your phone — with the Raspi camera attached, you should see the tag detected in the UI.
+*Optional:* Display an AprilTag such as [this tag16h5 example](https://berndpfrommer.github.io/tagslam_web/media/tag_16h5.png) on your phone — with the Raspi camera attached, Plugboard should draw the detected tag in the scene.
 
 ---
 
 [![Back to Home](https://img.shields.io/badge/Back-Home-2da44e?style=for-the-badge)](Home)
-[![Next Tutorial 1 - Through the Looking Glass](https://img.shields.io/badge/Next-Through%20the%20Looking%20Glass-1f6feb?style=for-the-badge)](Tutorial-1)

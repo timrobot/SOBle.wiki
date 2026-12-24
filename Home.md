@@ -1,6 +1,6 @@
 # Getting Started
 
-The SO101 Platform is a four-wheeled differential-drive mobile base with an SO101 arm mount, optional camera, and BLE teleop from your PC. After assembly, most people interact with the robot through the **SO101 Platform 3D Viewer** — connect a USB leader arm, pair over BLE, and drive the base, map joints, and view sensors in real time.
+The SO101 Platform is a four-wheeled differential-drive mobile base with an SO101 arm mount, optional camera, and BLE teleop from your PC. After assembly, most people interact with the robot through **Plugboard** — open a scene on the real robot, pair over BLE, and drive the base, map joints, and view sensors in real time.
 
 <table>
   <tr>
@@ -10,13 +10,13 @@ The SO101 Platform is a four-wheeled differential-drive mobile base with an SO10
       <br/><sub>Image and design attributed to @BIO-SS</sub>
     </td>
     <td width="50%" align="center">
-      <img src="images/AppPreview.png" width="100%" alt="SO101 Platform 3D Viewer"/>
-      <br/><em>3D Viewer app</em>
+      <img src="images/PlugboardScene.png" width="100%" alt="Plugboard"/>
+      <br/><em>Plugboard</em>
     </td>
   </tr>
 </table>
 
-The viewer is located at [**timrobot.github.io/SOBle**](https://timrobot.github.io/SOBle). Before connecting in Chrome, first enable the Bluetooth flags in `chrome://flags`. In the steps below, we explain how to build the platform which is used in SOBle.
+Plugboard is located at [**timrobot.github.io/SOBle**](https://timrobot.github.io/SOBle). Before connecting in Chrome, first enable the Bluetooth flags in `chrome://flags`. In the steps below, we explain how to build the platform which is used in SOBle.
 
 ### Source the Parts
 
@@ -27,22 +27,3 @@ The **SO101 follower arm** (Feetech servos and controller) are purchased separat
 ### Assembly
 
 Once parts are ready, follow the step-by-step [**Assembly Guide**](Assembly-Guide).
-
----
-
-## Tutorials
-
-| # | Tutorial |
-| --- | --- |
-| 1 | [Through the Looking Glass](Tutorial-1) |
-| 2 | [Getting the pose of an AprilTag cube](ATagPose) |
-| 3 | [Visualizing the pose of an AprilTag (optional)](ATagPoseViz) |
-| 4 | [Facing AprilTag using wheels](FaceATagWheels) |
-| 5 | [Facing AprilTag using arm](FaceATagArm) |
-| 6 | [Moving arm to AprilTag cube (2D plane)](MoveArmToATag2D) |
-| 7 | [Grabbing AprilTag cube](GrabATagCube) |
-| 8 | [Finding pose of camera relative to AprilTag landmark](ATag2CamPose) |
-| 9 | [Mapping AprilTag landmarks on 2D](ATagMap) |
-| 10 | [Getting incremental position (IMU-wheel odometry)](ImuWheelOdometry) |
-| 11 | [Path planning](PathPlanning) |
-| 12 | [Adjusting position (2D) using TagSLAM-odometry fusion](ATagLocalizeFusion) |
